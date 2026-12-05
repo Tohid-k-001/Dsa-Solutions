@@ -679,3 +679,19 @@ Can I reduce O(n²) to O(n)?
 ```
 
 **Practice the pattern, not just the problem.**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+<!---LeetCode Topics End-->
