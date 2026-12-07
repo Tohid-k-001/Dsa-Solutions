@@ -685,6 +685,7 @@ Can I reduce O(n²) to O(n)?
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -718,4 +719,12 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 <!---LeetCode Topics End-->
