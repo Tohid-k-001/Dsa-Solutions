@@ -686,6 +686,7 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
@@ -702,6 +703,7 @@ Can I reduce O(n²) to O(n)?
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -755,4 +757,12 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 <!---LeetCode Topics End-->
