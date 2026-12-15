@@ -702,12 +702,14 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -741,6 +743,7 @@ Can I reduce O(n²) to O(n)?
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Math
 | Problem Name | Difficulty |
@@ -786,4 +789,8 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
