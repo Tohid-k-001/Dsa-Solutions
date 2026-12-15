@@ -796,5 +796,6 @@ Can I reduce O(n²) to O(n)?
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0185-department-top-three-salaries](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [1193-monthly-transactions-i](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1193-monthly-transactions-i/) | Medium |
 <!---LeetCode Topics End-->
