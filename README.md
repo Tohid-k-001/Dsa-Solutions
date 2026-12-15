@@ -793,4 +793,8 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1193-monthly-transactions-i](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1193-monthly-transactions-i/) | Medium |
 <!---LeetCode Topics End-->
