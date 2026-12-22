@@ -1,52 +1,50 @@
+#include <bits/stdc++.h>
+using namespace std;
 
 class Solution {
-private:
-    // -1: unvisited, 0: false, 1: true
     int dp[41][41][2000];
+    int n, m;
 
-    bool dfs(const string& s1, const string& s2, int i, int j, int diff) {
-        if (i == s1.size() && j == s2.size()) {
+    bool solve(int i, int j, int diff, const string& s1, const string& s2) {
+        if (i == n && j == m) {
             return diff == 0;
         }
 
+        // Offset diff by 1000 so negative values map to valid array indices [0, 1999]
         int& res = dp[i][j][diff + 1000];
-        if (res != -1) {
-            return res;
+        if (res != -1) return res;
+
+        // Case 1: Both strings are aligned and point to matching characters
+        if (i < n && j < m && diff == 0 && s1[i] == s2[j]) {
+            if (solve(i + 1, j + 1, 0, s1, s2)) return res = 1;
         }
 
-        // Case 1: s1[i] is a digit -> expand all possible consecutive digit lengths
-        if (i < s1.size() && isdigit(s1[i])) {
+        // Case 2: s1 is behind or tied (diff <= 0), and s1[i] is a digit -> parse up to 3 digits
+        if (i < n && isdigit(s1[i]) && diff <= 0) {
             int val = 0;
-            for (int k = i; k < s1.size() && isdigit(s1[k]); ++k) {
+            for (int k = i; k < min(n, i + 3) && isdigit(s1[k]); ++k) {
                 val = val * 10 + (s1[k] - '0');
-                if (dfs(s1, s2, k + 1, j, diff + val)) {
-                    return res = 1;
-                }
+                if (solve(k + 1, j, diff + val, s1, s2)) return res = 1;
             }
-            return res = 0;
         }
 
-        // Case 2: s2[j] is a digit -> expand all possible consecutive digit lengths
-        if (j < s2.size() && isdigit(s2[j])) {
+        // Case 3: s2 is behind or tied (diff >= 0), and s2[j] is a digit -> parse up to 3 digits
+        if (j < m && isdigit(s2[j]) && diff >= 0) {
             int val = 0;
-            for (int k = j; k < s2.size() && isdigit(s2[k]); ++k) {
+            for (int k = j; k < min(m, j + 3) && isdigit(s2[k]); ++k) {
                 val = val * 10 + (s2[k] - '0');
-                if (dfs(s1, s2, i, k + 1, diff - val)) {
-                    return res = 1;
-                }
+                if (solve(i, k + 1, diff - val, s1, s2)) return res = 1;
             }
-            return res = 0;
         }
 
-        // Case 3: Neither is a digit; consume wildcard difference or match letters
-        if (diff > 0 && j < s2.size()) {
-            return res = dfs(s1, s2, i, j + 1, diff - 1);
+        // Case 4: s2 has extra wildcards (diff < 0), and s1[i] is a letter -> consume 1 wildcard
+        if (i < n && isalpha(s1[i]) && diff < 0) {
+            if (solve(i + 1, j, diff + 1, s1, s2)) return res = 1;
         }
-        if (diff < 0 && i < s1.size()) {
-            return res = dfs(s1, s2, i + 1, j, diff + 1);
-        }
-        if (diff == 0 && i < s1.size() && j < s2.size() && s1[i] == s2[j]) {
-            return res = dfs(s1, s2, i + 1, j + 1, 0);
+
+        // Case 5: s1 has extra wildcards (diff > 0), and s2[j] is a letter -> consume 1 wildcard
+        if (j < m && isalpha(s2[j]) && diff > 0) {
+            if (solve(i, j + 1, diff - 1, s1, s2)) return res = 1;
         }
 
         return res = 0;
@@ -54,7 +52,9 @@ private:
 
 public:
     bool possiblyEquals(string s1, string s2) {
+        n = s1.size();
+        m = s2.size();
         memset(dp, -1, sizeof(dp));
-        return dfs(s1, s2, 0, 0, 0);
+        return solve(0, 0, 0, s1, s2);
     }
 };
