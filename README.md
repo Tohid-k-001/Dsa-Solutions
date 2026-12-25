@@ -716,6 +716,7 @@ Can I reduce O(n²) to O(n)?
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -759,6 +760,7 @@ Can I reduce O(n²) to O(n)?
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -803,6 +805,7 @@ Can I reduce O(n²) to O(n)?
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Database
 | Problem Name | Difficulty |
@@ -821,4 +824,8 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
