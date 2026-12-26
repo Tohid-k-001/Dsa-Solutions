@@ -1,9 +1,9 @@
-with department_rnk as (
+with rancked_salary as (
     select 
         d.name as Department,
         e.name as Employee,
         e.salary as Salary,
-        dense_rank() over(partition by d.id order by e.salary desc) as rk
+        dense_rank() over (partition by d.name order by e.salary desc) as rnk
     from Employee e
     join Department d
     on e.departmentId = d.id
@@ -12,5 +12,5 @@ select
     Department,
     Employee,
     Salary
-from department_rnk
-where rk<=3;
+from rancked_salary
+where rnk <= 3;
