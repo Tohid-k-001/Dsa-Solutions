@@ -815,6 +815,7 @@ Can I reduce O(n²) to O(n)?
 | [0183-customers-who-never-order](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0183-customers-who-never-order/) | Easy |
 | [0184-department-highest-salary](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0184-department-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0185-department-top-three-salaries/) | Hard |
+| [0196-delete-duplicate-emails](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1193-monthly-transactions-i/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
