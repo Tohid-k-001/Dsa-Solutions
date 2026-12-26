@@ -701,6 +701,7 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -713,6 +714,7 @@ Can I reduce O(n²) to O(n)?
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -786,10 +788,12 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
