@@ -705,6 +705,7 @@ Can I reduce O(n²) to O(n)?
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -740,6 +741,7 @@ Can I reduce O(n²) to O(n)?
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -762,6 +764,7 @@ Can I reduce O(n²) to O(n)?
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 ## Number Theory
@@ -837,4 +840,20 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 <!---LeetCode Topics End-->
