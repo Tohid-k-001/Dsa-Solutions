@@ -691,6 +691,7 @@ Can I reduce O(n²) to O(n)?
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -702,6 +703,7 @@ Can I reduce O(n²) to O(n)?
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -767,6 +769,7 @@ Can I reduce O(n²) to O(n)?
 | [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
