@@ -726,10 +726,12 @@ Can I reduce O(n²) to O(n)?
 | [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3310-remove-methods-from-project](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3310-remove-methods-from-project](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -821,6 +823,7 @@ Can I reduce O(n²) to O(n)?
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [3310-remove-methods-from-project](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
