@@ -789,6 +789,7 @@ Can I reduce O(n²) to O(n)?
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
@@ -867,4 +868,8 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
