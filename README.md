@@ -774,6 +774,7 @@ Can I reduce O(n²) to O(n)?
 | [0486-predict-the-winner](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -875,4 +876,8 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0278-first-bad-version/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 <!---LeetCode Topics End-->
