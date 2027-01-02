@@ -686,6 +686,7 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -799,6 +800,7 @@ Can I reduce O(n²) to O(n)?
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3731-find-missing-elements](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Tohid-k-001/Dsa-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
